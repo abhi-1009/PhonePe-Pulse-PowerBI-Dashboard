@@ -1,0 +1,13 @@
+{
+  "name": "PhonePe Pulse",
+  "dataColors": ["#5F259F", "#00A3E0", "#F5A623", "#2EB67D", "#E5446D", "#7B61FF", "#1F3A5F", "#9AA5B1"],
+  "background": "#FFFFFF",
+  "foreground": "#2B2B2B",
+  "tableAccent": "#5F259F",
+  "good": "#2EB67D",
+  "neutral": "#F5A623",
+  "bad": "#E5446D",
+  "maximum": "#3B1466",
+  "center": "#8E5CC7",
+  "minimum": "#EDE7F6"
+}
