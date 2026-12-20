@@ -6,7 +6,7 @@
 
 **From six raw CSV files to a MySQL star schema and a 7-page, story-driven Power BI dashboard.**
 
-[![Video](https://img.shields.io/badge/🎥_VIDEO-Watch_the_walkthrough-5F259F?style=for-the-badge)](PASTE-VIDEO-LINK-HERE)
+[![Video](https://img.shields.io/badge/🎥_VIDEO-Watch_the_walkthrough-5F259F?style=for-the-badge)](docs/PhonePe_Pulse_VideoExplanation.mp4)
 [![Report](https://img.shields.io/badge/📄_REPORT-Analysis_report_PDF-00A3E0?style=for-the-badge)](docs/PhonePe_Pulse_Analysis_Report.pdf)
 
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
